@@ -1,0 +1,65 @@
+@import "tailwindcss";
+:root{
+    color-scheme:dark;
+
+    /* Colors */
+    --primary:#FE4702;
+    --accent:#FF6B1A;
+
+    --bg:#090909;
+    --bg-secondary:#111111;
+    --bg-card:#151515;
+
+    --text-primary:#F5F5F5;
+    --text-secondary:#BDBDBD;
+    --text-muted:#7B7B7B;
+
+    --border:#262626;
+
+    /* Typography */
+    --font-primary:"Space Grotesk",sans-serif;
+    --font-secondary:"Inter",sans-serif;
+    --font-mono:"JetBrains Mono",monospace;
+
+    --hero-title:clamp(3rem,8vw,7rem);
+    --section-title:clamp(2rem,5vw,4rem);
+    --body:clamp(.95rem,1vw,1.1rem);
+
+    /* Radius */
+    --radius:16px;
+
+    /* Shadow */
+    --shadow:0 20px 60px rgba(0,0,0,.45);
+
+    /* Glow */
+    --glow:0 0 40px rgba(255,90,10,.35);
+
+    /* Transition */
+    --transition:250ms cubic-bezier(.4,0,.2,1);
+
+    /* Layout */
+    --container:min(1440px,90%);
+    --section-padding:clamp(4rem,8vw,8rem);
+}
+
+
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(29, 29, 29);
+    color: white;
+  }
+
+  body {
+    font-family: sans-serif;
+  }
+}
