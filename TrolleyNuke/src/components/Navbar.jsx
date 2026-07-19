@@ -11,45 +11,45 @@ const Navbar = () => {
         </h2>
       </Link>
 
-      <ul className="nav-center hidden md:flex gap-6 text-[--text-primary] text-xl font-semibold">
-        <li>
-          <NavLink
-            to="/"
-            end
-            className={({ isActive }) =>
-              `cursor-pointer transition-colors ${
-                isActive ? "text-(--primary)" : "hover:text-(--primary)"
-              }`
-            }
-          >
-            Home
-          </NavLink>
-        </li>
-        <li>
-          <NavLink
-            to="/about"
-            className={({ isActive }) =>
-              `cursor-pointer transition-colors ${
-                isActive ? "text-(--primary)" : "hover:text-(--primary)"
-              }`
-            }
-          >
-            About
-          </NavLink>
-        </li>
-        <li>
-          <NavLink
-            to="/shop"
-            className={({ isActive }) =>
-              `cursor-pointer transition-colors ${
-                isActive ? "text-(--primary)" : "hover:text-(--primary)"
-              }`
-            }
-          >
-           Shop
-          </NavLink>
-        </li>
-      </ul>
+     <ul className="nav-center hidden md:flex gap-6 text-[--text-primary] text-xl font-semibold font-['Gabriela',serif]">
+  <li>
+    <NavLink
+      to="/"
+      end
+      className={({ isActive }) =>
+        `cursor-pointer transition-colors ${
+          isActive ? "text-(--primary)" : "hover:text-(--primary)"
+        }`
+      }
+    >
+      Home
+    </NavLink>
+  </li>
+  <li>
+    <NavLink
+      to="/about"
+      className={({ isActive }) =>
+        `cursor-pointer transition-colors ${
+          isActive ? "text-(--primary)" : "hover:text-(--primary)"
+        }`
+      }
+    >
+      About
+    </NavLink>
+  </li>
+  <li>
+    <NavLink
+      to="/shop"
+      className={({ isActive }) =>
+        `cursor-pointer transition-colors ${
+          isActive ? "text-(--primary)" : "hover:text-(--primary)"
+        }`
+      }
+    >
+      Shop
+    </NavLink>
+  </li>
+</ul>
 
       <button className="text-xl bg-red-500 hover:bg-red-600 transition-colors text-white rounded px-4 py-1 cursor-pointer">
         Logout
