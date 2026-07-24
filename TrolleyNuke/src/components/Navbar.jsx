@@ -1,11 +1,10 @@
-import logo from "../assets/logo.png"
+
 import { NavLink, Link } from "react-router";
 
 const Navbar = () => {
   return (
     <nav className="flex items-center justify-between w-screen mx-auto h-24 py-6 px-8">
       <Link to="/" className="nav-left flex items-center gap-2">
-        <img src={logo} width={35} alt="Logo" />
         <h2 className="text-2xl font-bold font-['Space_Grotesk',sans-serif]">
           Trolley<span className="text-(--primary)">Nuke</span>
         </h2>

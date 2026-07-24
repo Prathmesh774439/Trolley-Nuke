@@ -55,7 +55,7 @@ const Footer = () => {
 
         <hr className="border-(--border) mt-12" />
 
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-8">
+        <div className="flex flex-col md:flex-row justify-between items-center mx-5 gap-4 pt-8">
           <p className="text-(--text-muted) text-sm text-center md:text-left">
             © 2025 TrolleyNuke. Built with intention — by Prathmesh Kolam.
           </p>

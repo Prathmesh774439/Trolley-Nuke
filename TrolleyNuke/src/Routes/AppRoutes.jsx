@@ -5,7 +5,7 @@ import Login from './../components/Login';
 import Register from './../components/Register';
 import Home from "../components/Home";
 import About from "../components/About";
-import Shop from "../components/Shop";
+import Shop from './../pages/Shop';
 
 const AppRoutes = () => {
   return (
